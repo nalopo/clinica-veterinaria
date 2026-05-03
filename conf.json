@@ -1,0 +1,6 @@
+{
+    "host": "localhost",
+    "db": "clinica_veterinaria",
+    "user": "root",
+    "pass": "test"
+}

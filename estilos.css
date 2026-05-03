@@ -1,0 +1,178 @@
+/* PALETA DE COLORES VETERINARIA PRO */
+:root {
+    --primary: #2d6a4f;       /* Verde bosque profundo */
+    --secondary: #52b788;     /* Verde menta vibrante */
+    --accent: #d8f3dc;        /* Fondo verde muy claro */
+    --text: #1b4332;          /* Texto oscuro contrastado */
+    --danger: #e76f51;        /* Naranja/Rojo suave para eliminar */
+    --white: #ffffff;
+    --shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body {
+    font-family: 'Quicksand', 'Segoe UI', sans-serif; /* Quicksand es más amigable para veterinarias */
+    background-color: #f0f4f2;
+    color: var(--text);
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+/* BARRA DE USUARIO (Header) */
+div[style*="background-color"] {
+    background: linear-gradient(135deg, var(--primary), var(--secondary)) !important;
+    padding: 15px 30px !important;
+    border-radius: 15px !important;
+    color: white;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+}
+
+div[style*="background-color"] a {
+    color: var(--accent);
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    padding: 5px 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+div[style*="background-color"] a:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+/* TABLA DE PACIENTES */
+table {
+    width: 100%;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    border-collapse: collapse;
+    box-shadow: var(--shadow);
+    margin-top: 30px;
+    border: none !important;
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 20px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #edf2f0;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: #f9fffb;
+}
+
+/* BOTONES PRINCIPALES */
+a[href*="accion=crear"] {
+    display: inline-block;
+    background: var(--secondary);
+    color: white !important;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(82, 183, 136, 0.3);
+    transition: transform 0.3s;
+}
+
+a[href*="accion=crear"]:hover {
+    transform: translateY(-3px);
+    background: var(--primary);
+}
+
+/* FORMULARIOS (Login, Alta, Crear) */
+form {
+    max-width: 450px;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 25px;
+    margin: 40px auto;
+    box-shadow: var(--shadow);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 2px solid #e0e7e3;
+    border-radius: 12px;
+    background: #fafcfb;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--secondary);
+}
+
+button {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: var(--secondary);
+}
+
+/* ACCIONES EDITAR/ELIMINAR */
+.accion-eliminar {
+    color: var(--danger) !important;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+a[href*="editar"] {
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body { padding: 10px; }
+    table { font-size: 0.8rem; }
+    form { width: 90%; }
+}
